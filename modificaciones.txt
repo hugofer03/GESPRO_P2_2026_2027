@@ -3,3 +3,4 @@ Mapa base OSM - Commit1
 Mapa base OSM - Commit 2
 Informacion de Introduccion de anexo a F, problemas con referencias Biliograficas - Commit 1
 Referencias sin orden en introducción. Pendiente revisión - Commit 2
+Prompt sencillo en cuaderno jupiter - 1
